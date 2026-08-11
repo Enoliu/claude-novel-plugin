@@ -1,0 +1,28 @@
+{
+  "name": "local-claude-novel",
+  "owner": {
+    "name": "Claude Novel Contributors"
+  },
+  "metadata": {
+    "description": "Local marketplace for the claude-novel plugin (AI-assisted novel writing)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-novel",
+      "description": "AI-assisted novel writing for Claude Code — 6 tools, 3 agents, 11 commands, 5 skills. Full workflow from concept to review, with wuxia and reality-mapping support.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Claude Novel Contributors"
+      },
+      "tags": [
+        "novel",
+        "writing",
+        "creative-writing",
+        "wuxia",
+        "storytelling"
+      ],
+      "source": "./"
+    }
+  ]
+}
